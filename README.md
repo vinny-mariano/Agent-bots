@@ -18,6 +18,3 @@ Construir e validar um pipeline em Python que lê logs de assistência agrupados
 
 
 **zero LLM, zero API, agrupamento por chave na planilha de logs, atualização na planilha de destino sem perder linhas e "sem informação" como padrão quando nenhuma regra casar**
-
-
-****zero LLM, zero API, agrupamento por chave na planilha de logs, atualização na planilha de destino sem perder linhas e "sem informação" como padrão quando nenhuma regra casar****
