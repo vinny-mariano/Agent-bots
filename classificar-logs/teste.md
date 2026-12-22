@@ -1,3 +1,5 @@
+Comando de Teste Rápido:
+
 ``` prompt de comando
 python classificar_logs_v1.py \
   --logs-input logs.xlsx \
