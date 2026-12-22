@@ -1,0 +1,29 @@
+{
+  "rotulo_sem_match": "sem informação",
+  "preservar_existente": false,
+  "colunas": {
+    "chave_logs": "__SUBSTITUIR_CHAVE_LOGS__",
+    "texto_log": "__SUBSTITUIR_COLUNA_LOG__",
+    "chave_alvo": "__SUBSTITUIR_CHAVE_DESTINO__",
+    "destino_alvo": "motivo_padronizado"
+  },
+  "aliases": {
+    "__SUBSTITUIR_CHAVE_LOGS__": ["__ALIAS__"],
+    "__SUBSTITUIR_COLUNA_LOG__": ["__ALIAS__"],
+    "__SUBSTITUIR_CHAVE_DESTINO__": ["__ALIAS__"]
+  },
+  "regras": [
+    {
+      "rotulo": "FALHA DE AC",
+      "termos": ["__TERMO_1__"],
+      "exclusoes": ["__NEGACAO__"],
+      "usar_regex": false
+    },
+    {
+      "rotulo": "SEM AÇÃO",
+      "termos": ["__TERMO_2__"],
+      "exclusoes": [],
+      "usar_regex": false
+    }
+  ]
+}
