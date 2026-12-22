@@ -18,3 +18,7 @@ Construir e validar um pipeline em Python que lê logs de assistência agrupados
 
 
 **zero LLM, zero API, agrupamento por chave na planilha de logs, atualização na planilha de destino sem perder linhas e "sem informação" como padrão quando nenhuma regra casar**
+
+---
+
+O script não aceita caminhos posicionais sem flag (por exemplo, python.exe script.py logs.xlsx destino.xlsx), então o --rules continua obrigatório para o JSON entrar na execução. Se quiser rodar sem digitar --rules toda vez, basta dar um default via os.environ.get("REGRAS_JSON_PATH", "") no argparse — igual ao processar_causa.py.
